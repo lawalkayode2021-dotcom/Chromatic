@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"> <!-- Defines a scalable vector icon for the installed application. -->
+<defs> <!-- Starts reusable SVG paint definitions. -->
+<linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="1"> <!-- Defines the diagonal spectrum gradient. -->
+<stop offset="0" stop-color="#f0abfc"/> <!-- Sets the gradient's pink-violet beginning. -->
+<stop offset=".35" stop-color="#8b5cf6"/> <!-- Adds a violet transition. -->
+<stop offset=".68" stop-color="#38bdf8"/> <!-- Adds a blue transition. -->
+<stop offset="1" stop-color="#86efac"/> <!-- Ends the gradient in mint green. -->
+</linearGradient> <!-- Ends the gradient definition. -->
+</defs> <!-- Ends reusable SVG definitions. -->
+<rect width="512" height="512" rx="116" fill="#171525"/> <!-- Draws the dark rounded-square app background. -->
+<circle cx="256" cy="256" r="158" fill="none" stroke="url(#spectrum)" stroke-width="70"/> <!-- Draws the colourful spectrum ring. -->
+<circle cx="256" cy="256" r="73" fill="#171525"/> <!-- Creates a dark centre to form a clean ring mark. -->
+</svg> <!-- Ends the app icon. -->
